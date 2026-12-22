@@ -8,28 +8,25 @@ Tools built by **Mohamed Al Hajeri**.
 
 **Live: https://mrproof.cultureyes.ae**
 
-Find the security bugs that matter in the code you send it — with the price shown before you press Review.
+Find the security bugs that matter in the code you send it — with the price shown before you press Review,
+and a fix suggestion with each finding.
 
-- **Credits by the size of the review.** 1 credit = $1. One review costs 1 credit for each 16 KB of code,
-  or part — up to 64 KB: **1 / 2 / 3 / 4 credits**. Top up any whole dollar amount from **$10** through
-  Stripe Checkout. Credits never expire. No subscription, no plans, no tiers.
-- **You see the price before pressing Review** — a 0–64 KB ruler shows each file and the credits this
-  review will cost.
-- **Four severity tiers: CRITICAL, HIGH, MEDIUM, LOW** — every quoted line is checked against your code;
-  a second check always runs; only the corrected report reaches you.
-- **A BOUNTY SUBMISSION DRAFT at the end of every report** — target, highest severity, executive summary,
-  a `Top findings` table (`ID | Severity | Lines | Impact`) and a recommended fix order, copyable in one
-  press.
-- **Web app and `oh` terminal app** — the same account, the same credits.
+```sh
+curl -fsSL https://mrproof.cultureyes.ae/install.sh | sh
+```
 
-![Mr. Proof — live report](https://raw.githubusercontent.com/CULTUREYES-stack/mr-proof-showcase/main/screenshots/03-report-top.png)
+Then type `oh`. Mac and Linux, Node 18 or newer. On Windows, use the website.
 
-| Dashboard — credits, price list, Top up | Buy credits — Stripe Checkout | Admin |
-| --- | --- | --- |
-| ![Dashboard](https://raw.githubusercontent.com/CULTUREYES-stack/mr-proof-showcase/main/screenshots/05-dashboard.png) | ![Stripe Checkout](https://raw.githubusercontent.com/CULTUREYES-stack/mr-proof-showcase/main/screenshots/06-stripe-checkout.png) | ![Admin](https://raw.githubusercontent.com/CULTUREYES-stack/mr-proof-showcase/main/screenshots/07-admin.png) |
+- **Credits by the size of the review.** 1 credit = $25, for each 16 KB of code or part. Bigger reviews cost
+  less per KB, up to 256 KB for 10 credits. Credits never expire. No subscription.
+- **4 free credits for a new account** — one full review up to 64 KB, after you verify your email.
+- **Four severities: CRITICAL, HIGH, MEDIUM, LOW** — every quoted line is checked against your code, and a
+  second check always runs.
+- **The terminal and the web** — the same account, the same credits, the same reviews.
 
-Real screenshots taken on the live site. **Everything — how it works, the price list, step-by-step
-instructions with real timings, and all the screenshots — is here:
+![Mr. Proof in the terminal](https://raw.githubusercontent.com/CULTUREYES-stack/mr-proof-showcase/main/screens/oh.png)
+
+**Prices, step-by-step instructions and more screens:
 [mr-proof-showcase →](https://github.com/CULTUREYES-stack/mr-proof-showcase)**
 
 ---

@@ -35,8 +35,6 @@ Then type `oh`. Mac and Linux, Node 18 or newer. On Windows, use the website.
 
 - **[mr-code](https://github.com/CULTUREYES-stack/mr-code)** — a terminal coding agent that locks your
   blueprint before writing a line of code.
-- **[him-eval-api](https://github.com/CULTUREYES-stack/him-eval-api)** — HIM-Eval API, open-model evaluation
-  judged by MIZAN.
 - **[Gated-Embedding-Fusion](https://github.com/CULTUREYES-stack/Gated-Embedding-Fusion)** —
   build your own language model in under five days on a shoestring compute budget.
 - **[Hajeri-Trainer](https://github.com/CULTUREYES-stack/Hajeri-Trainer)** — training for pretraining,

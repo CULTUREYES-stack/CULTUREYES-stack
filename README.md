@@ -4,6 +4,16 @@ Tools built by **Mohamed Al Hajeri**.
 
 ---
 
+## One year, in 75 seconds
+
+[![Watch the CULTUREYES film: two glowing characters look over one long road at sunrise](https://www.cultureyes.ae/film/cover.webp)](https://www.cultureyes.ae/#film)
+
+I made an AI agent. He was smart, but he kept forgetting. So I built OpSoul, an operating system that creates operators and agents, and started building the whole stack: inference, models, agentic AI.
+
+**[Watch the film ▶](https://www.cultureyes.ae/#film)** · Arabic and English subtitles
+
+---
+
 ## Featured: Mr. Proof — code review by credits
 
 **Live: https://mrproof.cultureyes.ae**
